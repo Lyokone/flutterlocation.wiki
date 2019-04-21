@@ -1,4 +1,5 @@
 The FlutterLocation Plugin has experimental supports for Background Location.
+**This is a Work in Progress** so expect some bugs. Any report to help the development of this feature is more than welcome.
 
 # Principle
 You can register your application to receive location updates even when the application was closed by the user. The location updates will be dispatched 3 to 4 times by hour, or more often if the user has open another app that is using the Location service.
