@@ -1,6 +1,11 @@
-
 # :construction: **Work in Progress** :construction:
 The FlutterLocation Plugin has experimental supports for Background Location. Expect bugs, maybe more in iOS since I don't have a real device to test on it. Any report to help the development of this feature is more than welcome. 
+
+A [sample app](https://github.com/Lyokone/flutterlocation/tree/background_location/example/sample_background_updates) to help you start is available.
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Lyokone/flutterlocation/background_location/src/background_location.png" alt="Demo App" style="margin:auto" width="372" height="686">
+</p>
 
 # Principle
 You can register your application to receive location updates even when the application was closed by the user. The location updates will be dispatched 3 to 4 times by hour, or more often if the user has open another app that is using the Location service.
@@ -121,7 +126,7 @@ void registerPlugins(NSObject<FlutterPluginRegistry>* registry) {
 ```
 Your iOS installation is ready to receive background location updates!
 
-## Usage
+# Usage
 Let's now see how you can use the plugin for background notification:
 You use registerBackgroundLocation to register a callback function that will receive a list of Location periodically:
 ``` dart
@@ -147,5 +152,5 @@ void _registerListener() async {
 ```
 Please note that you need to have the location permission checked in order to receive background location. 
 
-## General note
+# General note
 Background location and more generally waking up an application in the background can cause battery drain. Please note that taking too long to handle the callback can cause your application to be waked up less frequently by the system.
