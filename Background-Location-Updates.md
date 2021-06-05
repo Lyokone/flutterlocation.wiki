@@ -1,4 +1,6 @@
-# :construction: **Work in Progress** :construction:
+# :warning: **Deprecated** :warning:
+You should not use this guide now. Check the README for the latests way to get background location updates.
+
 The FlutterLocation Plugin has experimental supports for Background Location. Expect bugs, maybe more in iOS since I don't have a real device to test on it. Any report to help the development of this feature is more than welcome. 
 
 A [sample app](https://github.com/Lyokone/flutterlocation/tree/background_location/example/sample_background_updates) to help you start is available.
